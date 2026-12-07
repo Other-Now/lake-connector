@@ -118,7 +118,12 @@ commit is a GET, and the gap would be much larger; **that was not measured here*
 * **Interop:** `scripts/interop.py` (above). **SQL:** `scripts/sql_check.py`. **Chaos:**
   `scripts/commit_chaos.py` / `chaos_matrix.py`.
 * **CI** (`.github/workflows/ci.yml`) fetches the REST catalog jar and runs `QUICK=1 scripts/run_all.sh`:
-  smaller tables, everything else the same.
+  smaller tables, everything else the same. The first run (47802634446, ubuntu-24.04) reproduced the
+  main results independently:
+  - unit tests pass;
+  - interop 25/25 identical;
+  - stale-rebase control: 115 acked commits lost;
+  - retry with the token: 0 duplicates; retry without it: 3 duplicated commits.
 
 ## Bugs and surprises
 
