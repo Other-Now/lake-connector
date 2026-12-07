@@ -1,0 +1,178 @@
+[
+ {
+  "version": 50,
+  "checkpoint": {
+   "cold": 2.914,
+   "warm": 2.366,
+   "logs": 51,
+   "live": 51
+  },
+  "checkpoint-all-cols": {
+   "cold": 2.452,
+   "warm": 2.539,
+   "logs": 51,
+   "live": 51
+  },
+  "json": {
+   "cold": 2.395,
+   "warm": 2.48,
+   "logs": 51,
+   "live": 51
+  },
+  "delta_rs_ms": 13.288740999996662
+ },
+ {
+  "version": 99,
+  "checkpoint": {
+   "cold": 6.006,
+   "warm": 2.597,
+   "logs": 1,
+   "live": 100
+  },
+  "checkpoint-all-cols": {
+   "cold": 6.637,
+   "warm": 3.093,
+   "logs": 1,
+   "live": 100
+  },
+  "json": {
+   "cold": 3.455,
+   "warm": 3.74,
+   "logs": 100,
+   "live": 100
+  },
+  "delta_rs_ms": 11.53274200009946
+ },
+ {
+  "version": 100,
+  "checkpoint": {
+   "cold": 5.805,
+   "warm": 2.71,
+   "logs": 2,
+   "live": 101
+  },
+  "checkpoint-all-cols": {
+   "cold": 7.043,
+   "warm": 2.823,
+   "logs": 2,
+   "live": 101
+  },
+  "json": {
+   "cold": 3.513,
+   "warm": 3.747,
+   "logs": 101,
+   "live": 101
+  },
+  "delta_rs_ms": 12.508894999882614
+ },
+ {
+  "version": 150,
+  "checkpoint": {
+   "cold": 7.032,
+   "warm": 3.655,
+   "logs": 52,
+   "live": 151
+  },
+  "checkpoint-all-cols": {
+   "cold": 7.587,
+   "warm": 3.895,
+   "logs": 52,
+   "live": 151
+  },
+  "json": {
+   "cold": 4.557,
+   "warm": 4.413,
+   "logs": 151,
+   "live": 151
+  },
+  "delta_rs_ms": 15.952594999816938
+ },
+ {
+  "version": 199,
+  "checkpoint": {
+   "cold": 6.21,
+   "warm": 3.101,
+   "logs": 1,
+   "live": 200
+  },
+  "checkpoint-all-cols": {
+   "cold": 6.986,
+   "warm": 3.564,
+   "logs": 1,
+   "live": 200
+  },
+  "json": {
+   "cold": 6.355,
+   "warm": 5.974,
+   "logs": 200,
+   "live": 200
+  },
+  "delta_rs_ms": 13.022479999790448
+ },
+ {
+  "version": 500,
+  "checkpoint": {
+   "cold": 8.521,
+   "warm": 5.445,
+   "logs": 2,
+   "live": 501
+  },
+  "checkpoint-all-cols": {
+   "cold": 9.458,
+   "warm": 5.669,
+   "logs": 2,
+   "live": 501
+  },
+  "json": {
+   "cold": 13.193,
+   "warm": 14.436,
+   "logs": 501,
+   "live": 501
+  },
+  "delta_rs_ms": 16.861278000078528
+ },
+ {
+  "version": 950,
+  "checkpoint": {
+   "cold": 16.471,
+   "warm": 8.953,
+   "logs": 52,
+   "live": 951
+  },
+  "checkpoint-all-cols": {
+   "cold": 14.063,
+   "warm": 9.229,
+   "logs": 52,
+   "live": 951
+  },
+  "json": {
+   "cold": 27.088,
+   "warm": 26.741,
+   "logs": 951,
+   "live": 951
+  },
+  "delta_rs_ms": 18.782848999990165
+ },
+ {
+  "version": 999,
+  "checkpoint": {
+   "cold": 12.202,
+   "warm": 7.419,
+   "logs": 1,
+   "live": 1000
+  },
+  "checkpoint-all-cols": {
+   "cold": 13.2,
+   "warm": 7.357,
+   "logs": 1,
+   "live": 1000
+  },
+  "json": {
+   "cold": 25.714,
+   "warm": 24.803,
+   "logs": 1000,
+   "live": 1000
+  },
+  "delta_rs_ms": 12.033598000016354
+ }
+]

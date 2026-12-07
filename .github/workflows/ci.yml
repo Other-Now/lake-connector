@@ -1,0 +1,33 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  end-to-end:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Python deps (pyarrow also provides Arrow/Parquet C++ for the build)
+        run: pip install -r requirements.txt
+      - name: Iceberg REST catalog jar (from the apache/iceberg-rest-fixture image)
+        run: scripts/fetch_rest_jar.sh 1.9.1 "$HOME/lc-deps/rest"
+      - name: Build, unit tests, interop, SQL check, benchmarks, commit chaos (quick sizes)
+        run: QUICK=1 BUILD=$PWD/build WORK=$RUNNER_TEMP/lc-run scripts/run_all.sh "$PWD/ci-results"
+      - name: Summary
+        if: always()
+        run: |
+          for f in ci-results/*.md; do echo "## $f"; cat "$f"; echo; done >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ci-results
+          path: ci-results

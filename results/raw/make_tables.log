@@ -1,0 +1,40 @@
+{
+ "iceberg": {
+  "events": {
+   "metadata": "/home/chiku/lc-run/wh/lc/events/metadata/00003-5aa5f189-f901-4f07-a433-74b2ec9e6c28.metadata.json",
+   "snapshots": [
+    {
+     "snapshot_id": 4992704423217131972,
+     "timestamp_ms": 1796639833533
+    },
+    {
+     "snapshot_id": 70653517811586780,
+     "timestamp_ms": 1796639833650
+    },
+    {
+     "snapshot_id": 2083151642556695888,
+     "timestamp_ms": 1796639833742
+    }
+   ]
+  },
+  "clustered": {
+   "metadata": "/home/chiku/lc-run/wh/lc/clustered/metadata/00001-41af7c90-f98d-4caa-ba07-03f1b59d2c83.metadata.json",
+   "files": 63
+  },
+  "shuffled": {
+   "metadata": "/home/chiku/lc-run/wh/lc/shuffled/metadata/00001-465edbd9-e1e2-4147-bb31-b31c97b279ea.metadata.json",
+   "files": 64
+  }
+ },
+ "delta": {
+  "events": {
+   "path": "/home/chiku/lc-run/delta/events",
+   "version": 4
+  },
+  "log1000": {
+   "path": "/home/chiku/lc-run/delta/log1000",
+   "version": 999,
+   "write_s": 28.883944272994995
+  }
+ }
+}
